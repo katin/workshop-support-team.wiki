@@ -34,3 +34,5 @@ Supply, bring, and deploy (install) a classroom Ethernet network.
 * assemble and test (router and hubs)
 * security and config check on router
 * secure a storage location for the gear when not at cons
+* advertise / make known this is available to be scheduled for workshops at BSides
+* manage the reservation / scheduling of this 
