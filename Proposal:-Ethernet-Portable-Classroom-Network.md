@@ -9,15 +9,15 @@ Supply, bring, and deploy (install) a classroom Ethernet network.
 
 ## Solution Requirements
 * equipment, purchased or donated:
-..* router(s), managed, configured
-..* hubs (powered), one per table, 12 hubs?
-..* cables to connect hubs to router (12?)
-..* cable to connect router to workshop server(s)
-..* cable to connect each participant to hubs (30-36 short cables?)
-..* a supply of Ethernet-to-USB converters (8-12?+)
-..* floor tape
-..* powerstrips? Extension cords for hub power?
-..* storage bin(s)
+-- router(s), managed, configured
+-- hubs (powered), one per table, 12 hubs?
+-- cables to connect hubs to router (12?)
+-- cable to connect router to workshop server(s)
+-- cable to connect each participant to hubs (30-36 short cables?)
+-- a supply of Ethernet-to-USB converters (8-12?+)
+-- floor tape
+-- powerstrips? Extension cords for hub power?
+-- storage bin(s)
 * router configuration
 * testing
 * transport and delivery
